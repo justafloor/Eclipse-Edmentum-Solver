@@ -1,6 +1,6 @@
 # Eclipse (Edmentum Solver) - V1.8.0
 
-Automate your Edmentum experience for free.
+Automate your Edmentum for free.
 
 [![Greasy Fork](https://img.shields.io/badge/Install%20from-Greasy%20Fork-red?style=for-the-badge)](https://greasyfork.org/en/scripts/578793-eclipse-edmentum-solver-v1-8-0)
 
